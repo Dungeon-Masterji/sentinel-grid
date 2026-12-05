@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-05T10:30:03.113070Z",
+  "mode": "map",
+  "n_alerts": 1,
+  "timings": {
+    "panel_s": 1.02,
+    "fit_s": 3.99,
+    "fuse_s": 1.75,
+    "surrogate_s": 0.62,
+    "build_explain_s": 0.02,
+    "shap_ms_max": 3.4,
+    "narrate_s": 0.52,
+    "total_s": 10.35
+  },
+  "surrogates": {
+    "heat-stress-cluster": {
+      "regression": {
+        "scenario_id": "heat-stress-cluster",
+        "task": "regression",
+        "model_fitted_at": "2026-12-05T02:00:25.557222+00:00",
+        "n_train": 25904,
+        "n_holdout": 6475,
+        "best_iteration": 100,
+        "fit_s": 0.186,
+        "r2_holdout": 0.9991,
+        "reused": true
+      },
+      "classification": {
+        "scenario_id": "heat-stress-cluster",
+        "task": "classification",
+        "model_fitted_at": "2026-12-05T02:00:25.557222+00:00",
+        "n_train": 25904,
+        "n_holdout": 6475,
+        "best_iteration": 90,
+        "fit_s": 0.196,
+        "auc_holdout": 0.9999,
+        "reused": true
+      }
+    },
+    "respiratory-dust-event": {
+      "regression": {
+        "scenario_id": "respiratory-dust-event",
+        "task": "regression",
+        "model_fitted_at": "2026-12-05T02:00:25.557222+00:00",
+        "n_train": 25904,
+        "n_holdout": 6475,
+        "best_iteration": 100,
+        "fit_s": 0.224,
+        "r2_holdout": 0.9985,
+        "reused": true
+      },
+      "classification": {
+        "scenario_id": "respiratory-dust-event",
+        "task": "classification",
+        "model_fitted_at": "2026-12-05T02:00:25.557222+00:00",
+        "n_train": 25904,
+        "n_holdout": 6475,
+        "best_iteration": 88,
+        "fit_s": 0.221,
+        "auc_holdout": 0.9995,
+        "reused": true
+      }
+    },
+    "infectious-cluster-signal": {
+      "regression": {
+        "scenario_id": "infectious-cluster-signal",
+        "task": "regression",
+        "model_fitted_at": "2026-12-05T02:00:25.557222+00:00",
+        "n_train": 25581,
+        "n_holdout": 6395,
+        "best_iteration": 100,
+        "fit_s": 0.176,
+        "r2_holdout": 0.9996,
+        "reused": true
+      },
+      "classification": {
+        "scenario_id": "infectious-cluster-signal",
+        "task": "classification",
+        "model_fitted_at": "2026-12-05T02:00:25.557222+00:00",
+        "n_train": 25582,
+        "n_holdout": 6394,
+        "best_iteration": 87,
+        "fit_s": 0.171,
+        "auc_holdout": 0.9999,
+        "reused": true
+      }
+    }
+  },
+  "narration": {
+    "alerts": 1,
+    "calls": 1,
+    "tokens": 679,
+    "tokens_today": 2802,
+    "offline": null,
+    "llm_en": 1,
+    "llm_ar": 1,
+    "llm_action": 1
+  },
+  "notice": "Fused from synthetic clinical (Synthea) and synthetic workforce data plus real environmental observations. Decision support only.",
+  "routing": {
+    "enabled": false,
+    "sent": 0,
+    "failed": 0,
+    "skipped": 1
+  }
+}
