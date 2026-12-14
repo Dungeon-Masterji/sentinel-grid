@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-14T13:35:06.144053Z",
+  "mode": "map",
+  "n_alerts": 1,
+  "timings": {
+    "panel_s": 1.02,
+    "fit_s": 8.34,
+    "fuse_s": 1.38,
+    "surrogate_s": 2.26,
+    "build_explain_s": 0.04,
+    "shap_ms_max": 3.8,
+    "narrate_s": 46.07,
+    "total_s": 61.26
+  },
+  "surrogates": {
+    "heat-stress-cluster": {
+      "regression": {
+        "scenario_id": "heat-stress-cluster",
+        "task": "regression",
+        "model_fitted_at": "2026-12-14T13:35:06.144053+00:00",
+        "n_train": 25911,
+        "n_holdout": 6477,
+        "best_iteration": 100,
+        "fit_s": 0.298,
+        "r2_holdout": 0.9989,
+        "reused": false
+      },
+      "classification": {
+        "scenario_id": "heat-stress-cluster",
+        "task": "classification",
+        "model_fitted_at": "2026-12-14T13:35:06.144053+00:00",
+        "n_train": 25912,
+        "n_holdout": 6476,
+        "best_iteration": 92,
+        "fit_s": 0.303,
+        "auc_holdout": 0.9997,
+        "reused": false
+      }
+    },
+    "respiratory-dust-event": {
+      "regression": {
+        "scenario_id": "respiratory-dust-event",
+        "task": "regression",
+        "model_fitted_at": "2026-12-14T13:35:06.144053+00:00",
+        "n_train": 25911,
+        "n_holdout": 6477,
+        "best_iteration": 100,
+        "fit_s": 0.279,
+        "r2_holdout": 0.9987,
+        "reused": false
+      },
+      "classification": {
+        "scenario_id": "respiratory-dust-event",
+        "task": "classification",
+        "model_fitted_at": "2026-12-14T13:35:06.144053+00:00",
+        "n_train": 25911,
+        "n_holdout": 6477,
+        "best_iteration": 100,
+        "fit_s": 0.278,
+        "auc_holdout": 0.9997,
+        "reused": false
+      }
+    },
+    "infectious-cluster-signal": {
+      "regression": {
+        "scenario_id": "infectious-cluster-signal",
+        "task": "regression",
+        "model_fitted_at": "2026-12-14T13:35:06.144053+00:00",
+        "n_train": 25416,
+        "n_holdout": 6353,
+        "best_iteration": 100,
+        "fit_s": 0.234,
+        "r2_holdout": 0.9997,
+        "reused": false
+      },
+      "classification": {
+        "scenario_id": "infectious-cluster-signal",
+        "task": "classification",
+        "model_fitted_at": "2026-12-14T13:35:06.144053+00:00",
+        "n_train": 25416,
+        "n_holdout": 6353,
+        "best_iteration": 100,
+        "fit_s": 0.22,
+        "auc_holdout": 0.9999,
+        "reused": false
+      }
+    }
+  },
+  "narration": {
+    "alerts": 1,
+    "calls": 1,
+    "tokens": 1283,
+    "tokens_today": 1283,
+    "offline": "gave up after 4 attempts: HTTP 503: {\"error\":{\"message\":\"Service unavailable. Visit https://groqstatus.com/ to see if there is an active incident.\",\"type\":\"internal_server_error\"}}\n",
+    "llm_en": 1,
+    "llm_ar": 0,
+    "llm_action": 0
+  },
+  "notice": "Fused from synthetic clinical (Synthea) and synthetic workforce data plus real environmental observations. Decision support only.",
+  "routing": {
+    "enabled": false,
+    "sent": 0,
+    "failed": 0,
+    "skipped": 1
+  }
+}
